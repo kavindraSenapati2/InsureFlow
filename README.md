@@ -210,12 +210,13 @@ npm.cmd run build
 Observed output (`npm.cmd test`):
 
 ```text
- ✓ src/App.test.tsx (3 tests) 1243ms
-   ✓ InsureFlow React UI > files a claim and marks a notification as read on Claims & Alerts tab 842ms
+ ✓ src/App.test.tsx (3 tests) 1384ms
+   ✓ InsureFlow React UI > logs in as customer, previews premium, and hides adjuster queue 325ms
+   ✓ InsureFlow React UI > files a claim and marks a notification as read on Claims & Alerts tab 887ms
 
  Test Files  1 passed (1)
       Tests  3 passed (3)
-   Duration  2.28s (transform 83ms, setup 73ms, collect 210ms, tests 1.24s, environment 413ms, prepare 92ms)
+   Duration  2.83s (transform 106ms, setup 115ms, collect 271ms, tests 1.38s, environment 636ms, prepare 129ms)
 ```
 
 Observed output (`npm.cmd run build`):
@@ -224,10 +225,12 @@ Observed output (`npm.cmd run build`):
 vite v6.4.6 building for production...
 transforming...
 ✓ 32 modules transformed.
+rendering chunks...
+computing gzip size...
 dist/index.html                   0.43 kB │ gzip:  0.29 kB
 dist/assets/index-IkdlK1d-.css    3.74 kB │ gzip:  1.30 kB
-dist/assets/index-kp64Dh1L.js   161.79 kB │ gzip: 51.01 kB
-✓ built in 374ms
+dist/assets/index-BwFj6lVd.js   161.81 kB │ gzip: 51.02 kB
+✓ built in 392ms
 ```
 
 ### 3. Docker Compose Validation
