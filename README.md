@@ -177,14 +177,14 @@ Observed Reactor Summary:
 ```text
 [INFO] Reactor Summary for InsureFlow Platform 1.0.0-SNAPSHOT:
 [INFO] 
-[INFO] InsureFlow Platform ................................ SUCCESS [  0.234 s]
-[INFO] InsureFlow Common .................................. SUCCESS [  5.748 s]
-[INFO] InsureFlow Policy Service .......................... SUCCESS [ 17.663 s]
-[INFO] InsureFlow Claims Service .......................... SUCCESS [ 22.599 s]
-[INFO] InsureFlow Notification Service .................... SUCCESS [ 34.172 s]
+[INFO] InsureFlow Platform ................................ SUCCESS [  0.256 s]
+[INFO] InsureFlow Common .................................. SUCCESS [  6.282 s]
+[INFO] InsureFlow Policy Service .......................... SUCCESS [ 15.957 s]
+[INFO] InsureFlow Claims Service .......................... SUCCESS [ 29.818 s]
+[INFO] InsureFlow Notification Service .................... SUCCESS [ 18.822 s]
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
-[INFO] Total time:  01:20 min
+[INFO] Total time:  01:11 min
 ```
 
 Observed Test & JaCoCo XML Results (`target/site/jacoco/jacoco.xml`):

@@ -31,7 +31,11 @@ export function ClaimsView({
   const [busy, setBusy] = useState(false);
 
   const canFileClaim = user.role !== 'ADJUSTER';
-  const resolvedPolicyId = selectedPolicyId || (activePolicies[0] ? String(activePolicies[0].id) : '');
+  const resolvedPolicyId = activePolicies.some((p) => String(p.id) === selectedPolicyId)
+    ? selectedPolicyId
+    : activePolicies[0]
+      ? String(activePolicies[0].id)
+      : '';
 
   async function handleFileClaim(e: FormEvent) {
     e.preventDefault();

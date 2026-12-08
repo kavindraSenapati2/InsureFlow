@@ -5,10 +5,10 @@ COPY common/pom.xml common/
 COPY policy-service/pom.xml policy-service/
 COPY claims-service/pom.xml claims-service/
 COPY notification-service/pom.xml notification-service/
-RUN mvn -B -pl notification-service -am dependency:go-offline
 COPY common/src common/src
+RUN mvn -B -pl common install -DskipTests && mvn -B -pl notification-service dependency:go-offline
 COPY notification-service/src notification-service/src
-RUN mvn -B -pl notification-service -am clean package -DskipTests
+RUN mvn -B -pl notification-service package -DskipTests
 
 FROM eclipse-temurin:17-jre-alpine
 WORKDIR /app
